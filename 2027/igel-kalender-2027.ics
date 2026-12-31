@@ -6,335 +6,783 @@ METHOD:PUBLISH
 X-WR-CALNAME:Igel-Kalender 2027
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:igel-2027-20270111-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:a397ba81-4e7d-5f89-ac00-2e3ec9907e0e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Einsammeln der Tannenbäume – Musikverein Igel
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Igel und Liersberg
+END:VEVENT
+BEGIN:VEVENT
+UID:igel-2027-20270111-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270113-abfuhr-papier-blaue-tonne-und-gelber-sack@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Abfuhr Papier (blaue Tonne) und Gelber Sack
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270125-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:fc731f12-1ac2-5d99-9204-ca99db67ba83@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Neujahrsumtrunk – TVGG Igel
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Tennisanlage\, Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:igel-2027-20270125-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270208-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Abfuhr Restabfall (graue Tonne)
-CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Igel und Liersberg
+UID:c78c6dac-05fe-5886-b1d0-8de19a53dfb9@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Kinderkappensitzung – Igeler Carnevalsverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Mehrzweckhalle Langsur\, 54308 Langsur
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270208-schlie-tag-kita@igel-kalender
-DTSTAMP:20261231T083300Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Schließtag Kita
-CATEGORIES:Kita
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Kindertagesstätte\, Igel
+UID:307e021e-531d-570f-bfd8-0f47c0db182f@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Kappensitzung – Igeler Carnevalsverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Mehrzweckhalle Langsur\, 54308 Langsur
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270308-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270309
-SUMMARY:Abfuhr Restabfall (graue Tonne)
-CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Igel und Liersberg
+UID:384ce36f-1ed3-5951-8f08-acc0e40fb17e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270313-gartenaktionstag-kita@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:9c47372a-2a8a-56ea-860a-387026ce2a1e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Karnevalsumzug – Igeler Carnevalsverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Ortslage\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:b02da22e-1d59-524b-b2ea-dc7ed864d609@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Karnevalsausklang – ICV
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:80be8dfa-8636-57ad-8653-c26a38466f46@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Heringsessen – Gasthaus Zum Löwen
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:d6727627-249d-5067-9d71-8630d1a60e3e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Gartenaktionstag / Feuer für den Frühling – Igel
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5d0a5699-3971-5327-a139-485f440045b5@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Jahreshauptversammlung – Fischerverein\, Zum Löwen
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5bf11b34-d1d6-56db-b28e-19ce9b8065b7@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Jahreshauptversammlung – Tennisanlage TVGG
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:12922ed8-5258-55ae-a6fa-02fa15bc3623@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Jahreshauptversammlung – MV Lyra Igel
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:436e9c33-6090-5c10-85c9-e9d31c530b8d@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Gartenaktionstag Kita
+SUMMARY:Gartenaktionstag / Feuer für den Frühling – Igel
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Igel
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270405-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-SUMMARY:Abfuhr Restabfall (graue Tonne)
-CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Igel und Liersberg
+UID:b1f9493a-5e26-5508-8de9-00d442e6afc1@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Jahreshauptversammlung – Fischerverein\, Zum Löwen
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270419-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
-SUMMARY:Abfuhr Restabfall (graue Tonne)
-CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
-LOCATION:Igel und Liersberg
+UID:e26b0f69-df27-577f-811d-ea3c5d12eb40@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Jahreshauptversammlung – Tennisanlage TVGG
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270612-sommerfest-des-musikvereins@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:d79d2a50-0c67-5360-b01f-2a82f802adc2@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Jahreshauptversammlung – Heimat- und Kulturverein
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:277ffdf1-3c80-5bee-af5e-1099da6d8979@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Frühjahrsputz in Igel und Liersberg
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f7ec96b0-9168-553f-910a-ed61f9ce38aa@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ostereierschießen – Schützenverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:e59c510a-a965-5281-858d-eb2b34bd4122@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ostereierschießen – Schützenverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:c14bab76-69e5-5e83-b465-a9ce65b97e8a@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Mini-Turnier Handball – HSC Igel
+CATEGORIES:Sport
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:2e0c8438-2d52-568e-a2fe-fe86e16bb91b@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Kommunion in Igel
+CATEGORIES:Kirche
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:49fb6b64-a5cb-5ef1-b73d-751f9cfdf608@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:64bd3bd5-dd6f-5b6c-84e5-2064ea1b97fa@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Damen-/Herren-LK-Turnier – Tennisanlage TVGG
+CATEGORIES:Sport
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:27c8aa69-634b-54d1-a45d-81486952a453@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Igel spielt Tennis – Tennisanlage TVGG
+CATEGORIES:Sport
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb932e41-0177-5075-8cba-f0bbba174ede@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Tagesausflug – Heimat- und Kulturverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d8b04a-bff4-502d-8aac-499a9387e82e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Jahreshauptversammlung – ICV
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd533c73-e35b-5829-9dfe-513436984594@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Tanz in den Mai – FFW Igel / FFW Liersberg
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:94c82fb2-c563-58cb-b1be-6d0914787e62@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Maiständchen – MV Lyra Igel
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec416de-38c9-51f8-88e1-ead20c8bd202@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Offene Probe Lyraison Igel-Langsur
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Ort je nach Witterung
+END:VEVENT
+BEGIN:VEVENT
+UID:4a328ad9-a8f3-58b4-b063-f98bbbce4ef0@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Familienfest Handballsportclub
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Turnhalle Igel\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:b2862f2c-2787-5116-8400-ad1bec1819fc@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Familienfest Kita
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Kindertagesstätte\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:7acb46b6-50b5-5164-bcec-b0e5272c3a10@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:Sommerfest des Musikvereins
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 LOCATION:Bürgerhaus
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270614-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:igel-2027-20270614-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
+UID:1f0aabc0-aa93-5c3a-941c-f7f95d7db467@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Jahreshauptversammlung – Förderverein Alte Kirche
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Bürgerhaus
+END:VEVENT
+BEGIN:VEVENT
 UID:igel-2027-20270620-fischerfest@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Fischerfest
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Weiheranlage\, Igel
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270620-sommermatinee@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Sommermatinee
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Alte Kirche\, 54298 Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270628-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:2d6d2a2f-cffa-5d6c-9f61-9d52577839d0@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:igel-2027-20270628-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270709-schlie-tag-kita-igel@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Schließtag Kita Igel
 CATEGORIES:Kita
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Kindertagesstätte\, Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270726-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:igel-2027-20270726-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270805-abfuhr-papier-blaue-tonne-und-gelber-sack@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Abfuhr Papier (blaue Tonne) und Gelber Sack
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270807-feuerwehrfest-mit-einweihung-des-neuen-lf-10@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:Feuerwehrfest mit Einweihung des neuen LF 10
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Feuerwehrvorplatz\, 54298 Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270814-kirmes-liersberg@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:bba1175c-93da-5755-981b-d2f74b7fa12b@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270817
 SUMMARY:Kirmes Liersberg
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 LOCATION:Platz vor dem Bürgerhaus\, 54298 Igel-Liersberg
 END:VEVENT
 BEGIN:VEVENT
+UID:d71f43ac-7010-555d-ab0f-66dc4e20c081@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Sommersoiree
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Alte Kirche\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:18e04ba7-ca90-58b5-8742-147634d850ae@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:e4518ce7-877d-5847-b2a0-9c6e0f7d899e@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Sommerfest ICV
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Platz vor der Gemeindehalle\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
 UID:igel-2027-20270902-abfuhr-papier-blaue-tonne-und-gelber-sack@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Abfuhr Papier (blaue Tonne) und Gelber Sack
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270904-lk-turnierwochenende@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:3b796948-69ba-538f-8f98-339955b1f14a@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Offene Probe Lyraison Igel-Langsur
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:a5df0313-93f4-5b62-a0fa-430273a35bcf@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:LK Turnierwochenende
 CATEGORIES:Sport
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 LOCATION:Tennisanlage\, 54298 Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270906-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:igel-2027-20270906-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270918-musical-rund-um-den-hund@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:effda28f-6bbb-5f65-ac94-9ade508bb6e8@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
 SUMMARY:Musical „Rund um den Hund“
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 LOCATION:Gasthaus Zum Löwen\, 54298 Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20270920-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:igel-2027-20270920-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20270930-abfuhr-papier-blaue-tonne-und-gelber-sack@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Abfuhr Papier (blaue Tonne) und Gelber Sack
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20271004-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:igel-2027-20271004-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271005
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20271022-igeler-kulturherbst@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:dd50bec7-c638-57e7-8fb0-05060e2347a0@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dionysiussevent
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:477feb15-bd04-5299-b820-5994a5727a2d@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Kirmes Igel
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:3c859964-73a6-5de0-995c-15c5ed4ec353@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:4826ab58-c00a-5489-84e2-d9a8ce1202ca@igel-kalender-2027
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271101
 SUMMARY:Igeler Kulturherbst
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller mehrtägiger Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
 LOCATION:Igel
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20271102-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:de86fcc5-360c-5c78-b08f-fca0b3734005@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Allerheiligen / Ehrengedenken
+CATEGORIES:Gedenkveranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Friedhöfe\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:igel-2027-20271102-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20271111-sankt-martins-umzug-igel@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Sankt-Martins-Umzug Igel
 CATEGORIES:Veranstaltung
 DESCRIPTION:Beginn: 19:00 Uhr.
 LOCATION:Igel\, 54298 Igel
-DESCRIPTION:Beginn: 19:00 Uhr.
 END:VEVENT
 BEGIN:VEVENT
 UID:igel-2027-20271111-sankt-martins-umzug-liersberg@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Sankt-Martins-Umzug Liersberg
 CATEGORIES:Veranstaltung
 DESCRIPTION:Beginn: 18:00 Uhr.
 LOCATION:Liersberg\, 54298 Igel-Liersberg
-DESCRIPTION:Beginn: 18:00 Uhr.
 END:VEVENT
 BEGIN:VEVENT
-UID:igel-2027-20271129-abfuhr-restabfall-graue-tonne@igel-kalender
-DTSTAMP:20261231T083300Z
+UID:0d80e9c1-39e7-53c6-9497-e54763c6dfb2@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Volkstrauertag
+CATEGORIES:Gedenktag
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a277bbf-2cc5-5178-a74f-359392590fba@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Jahreshauptversammlung Sportverein Igel-Liersberg
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Gemeindehaus\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:6c778708-2c91-5450-a213-014fdf064165@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Sankt Martin in der Kita
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Kindertagesstätte\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:4043c713-0bfc-5f77-bd9a-09dcfa271295@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Prinzenproklamation – Igeler Carnevalsverein
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Mehrzweckhalle Langsur\, 54308 Langsur
+END:VEVENT
+BEGIN:VEVENT
+UID:8b6ca950-f9eb-5c7c-91dd-7e550e8b27f8@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Bunter Abend – Förderverein Alte Kirche
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Gasthaus Zum Löwen\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:39e9cc5e-4c8e-5583-80f8-e1bf4ae50f11@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:1. Advent
+CATEGORIES:Kirche
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:igel-2027-20271129-abfuhr-restabfall-graue-tonne-@igel-kalender
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271130
 SUMMARY:Abfuhr Restabfall (graue Tonne)
 CATEGORIES:Abfallentsorgung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Igel und Liersberg
 END:VEVENT
 BEGIN:VEVENT
+UID:c71124c0-39b5-589a-871f-82d28131c126@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Nikolaus kommt mit dem Schiff
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Moselanleger/Bürgerhaus\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:2c03d012-6b6b-5217-8020-1801398a922c@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:2. Advent
+CATEGORIES:Kirche
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
 UID:igel-2027-20271209-schlie-tag-kita@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:Schließtag Kita
 CATEGORIES:Kita
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Kindertagesstätte\, Igel
 END:VEVENT
 BEGIN:VEVENT
+UID:a7808531-58d7-56e7-a2c9-87c8ff8cfcdb@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Tannenbaumverkauf
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Feuerwehrvorplatz\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:10ad2ea3-0f20-52a8-a932-a6de4e4f5f34@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Konzert des Musikvereins
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Kirche\, Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:5dd83b62-6060-5ce4-848d-84f274fa2eff@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Gemeinderatssitzung
+CATEGORIES:Gemeinde
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e58fbd-fb96-56ba-be33-e8a9cea985c8@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Jahreshauptversammlung Handballsportclub Igel
+CATEGORIES:Verein
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Ratssaal\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
+UID:7f10004f-cc76-5dd2-992a-e5d7e42cc271@igel-kalender-2027
+DTSTAMP:20261231T100000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Glühweinzauber
+CATEGORIES:Veranstaltung
+DESCRIPTION:Aus dem gedruckten Igel-Kalender 2027 übertragen.
+LOCATION:Weingut Scharfbillig\, 54298 Igel
+END:VEVENT
+BEGIN:VEVENT
 UID:igel-2027-20271225-einstimmen-auf-weihnachten@igel-kalender
-DTSTAMP:20261231T083300Z
+DTSTAMP:20261231T100000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:Einstimmen auf Weihnachten
 CATEGORIES:Veranstaltung
-DESCRIPTION:Offizieller Veranstaltungseintrag der Ortsgemeinde Igel.
+DESCRIPTION:Offizieller Eintrag der Ortsgemeinde Igel.
 LOCATION:Alte Kirche\, 54298 Igel
 END:VEVENT
 END:VCALENDAR
